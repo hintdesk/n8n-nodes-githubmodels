@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-githubmodels",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "n8n Language Model node for GitHub Models",
 	"license": "MIT",
 	"homepage": "https://github.com/hintdesk/n8n-nodes-githubmodels",
