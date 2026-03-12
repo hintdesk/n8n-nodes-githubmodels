@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-githubmodels.gitHubChatModel",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["AI", "Developer Tools"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.github.com/en/github-models"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.github.com/en/github-models"
+			}
+		]
+	}
+}
